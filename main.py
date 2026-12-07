@@ -6,8 +6,8 @@ Writes the single-sentence entry to /output/entry.txt. Stdlib only.
 import os
 
 LINE = (
-    "Warm lap, slow can-opener, doors inexplicably closed, laptop bed "
-    "confiscated nightly: three stars, would nap on again."
+    "Warm lap, slow can-opener, doors closed, laptop bed confiscated, "
+    "3am zoomies free: three stars, would nap on again."
 )
 
 
