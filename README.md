@@ -9,7 +9,7 @@ My cat's honest review of me in one line, for the make.fun bounty
 
 ## Entry
 
-> Warm lap, slow can-opener, doors inexplicably closed, laptop bed confiscated nightly: three stars, would nap on again.
+> Warm lap, slow can-opener, doors closed, laptop bed confiscated, 3am zoomies free: three stars, would nap on again.
 
 ## Run it
 
